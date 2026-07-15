@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Chonburi&family=Mitr:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* base */
+  --cream: #fdf6ec;
+  --cream-deep: #f7ecd9;
+  --card: #ffffff;
+  --ink: #2b2420;
+  --ink-dim: #8a7c6a;
+  --line: rgba(43, 36, 32, 0.09);
+
+  /* brand accents */
+  --terracotta: #d9713f;
+  --terracotta-deep: #b8562a;
+  --forest: #33513f;
+  --forest-deep: #24382c;
+  --forest-soft: #4e7a64;
+  --gold: #d9a441;
+  --gold-soft: #f1cf87;
+
+  --shadow-sm: 0 4px 14px rgba(43, 36, 32, 0.07);
+  --shadow-md: 0 14px 34px rgba(43, 36, 32, 0.12);
+  --radius-lg: 28px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Mitr', sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.display {
+  font-family: 'Chonburi', 'Mitr', sans-serif;
+  margin: 0;
+  font-weight: 400;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
