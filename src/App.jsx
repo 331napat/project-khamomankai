@@ -6,25 +6,25 @@ const MENU = [
     id: 'tod',
     name: 'ข้าวมันไก่ทอด',
     desc: 'ไก่ทอดกรอบนอกนุ่มใน หอมกระเทียม เสิร์ฟพร้อมน้ำจิ้มสูตรร้าน',
-    img: 'https://images.unsplash.com/photo-1605209971703-73c7ed7c923e?auto=format&fit=crop&w=800&q=80',
+    img: 'https://food.mthai.com/app/uploads/2017/11/Hainanese-chicken-rice.jpg',
   },
   {
     id: 'tom',
     name: 'ข้าวมันไก่ต้ม',
     desc: 'ไก่ต้มนุ่มฉ่ำ หนังเด้ง หุงข้าวด้วยน้ำมันไก่แท้',
-    img: 'https://images.unsplash.com/photo-1681311370652-4bae085833de?auto=format&fit=crop&w=800&q=80',
+    img: 'https://sp-ao.shortpixel.ai/client/to_webp,q_lossy,ret_img,w_1140,h_815/https://shopee.co.th/blog/wp-content/uploads/2020/10/%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B9%84%E0%B8%81%E0%B9%88-1140x815.jpg',
   },
   {
     id: 'teri',
     name: 'ข้าวมันไก่เทอริยากิ',
     desc: 'ไก่ย่างซอสเทอริยากิเข้มข้น หวานเค็มลงตัว',
-    img: 'https://images.unsplash.com/photo-1636401870585-a8852371e84a?auto=format&fit=crop&w=800&q=80',
+    img: 'https://images.unsplash.com/photo-1636401870585-a8852371e84a?auto=format&fit=crop&w=800&q=80https://food.mthai.com/app/uploads/2019/03/Teriyaki-Chicken.jpg',
   },
   {
     id: 'saab',
     name: 'ข้าวมันไก่แซ่บ',
     desc: 'ไก่ฉีกคลุกน้ำจิ้มแซ่บ พริกสด สูตรเผ็ดจี๊ด',
-    img: 'https://images.unsplash.com/photo-1676610530962-0328d9f1cb6f?auto=format&fit=crop&w=800&q=80',
+    img: 'https://www.channelj.co.th/wp-content/uploads/2021/11/%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%A2%E0%B8%B3%E0%B9%84%E0%B8%81%E0%B9%88%E0%B9%81%E0%B8%8B%E0%B9%88%E0%B8%9A-4-2.jpg',
   },
 ];
 
@@ -46,7 +46,14 @@ function Header({ page, setPage, cartCount }) {
     <header className="site-header">
       <div className="header-inner">
         <div className="brand">
-          <div className="mark">🍗</div>
+          <div className="mark">
+            <svg width="26" height="26" viewBox="0 0 48 48" fill="none">
+              <path d="M10 24c0 7.7 6.3 14 14 14s14-6.3 14-14" stroke="#fdf6ec" strokeWidth="2.6" strokeLinecap="round" />
+              <path d="M8 24h32" stroke="#fdf6ec" strokeWidth="2.6" strokeLinecap="round" />
+              <ellipse cx="24" cy="20" rx="9" ry="5" fill="#fdf6ec" />
+              <path d="M18 10c-1 2 1 3 0 5M24 8c-1 2 1 3 0 5M30 10c-1 2 1 3 0 5" stroke="#fdf6ec" strokeWidth="2" strokeLinecap="round" />
+            </svg>
+          </div>
           <div>
             <div className="name">ข้าวมันไก่</div>
             <div className="sub">เปิดจันทร์-ศุกร์ 06:00 – 13:00</div>
